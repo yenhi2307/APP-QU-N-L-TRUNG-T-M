@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbars for a beautiful, premium aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* @media print layouts for zero-hassle, pristine PDF exports */
+@media print {
+  /* Hide every single element in the viewport */
+  body * {
+    visibility: hidden;
+  }
+  /* Show only our dedicated print document and its children */
+  #printable-area-inner, #printable-area-inner * {
+    visibility: visible;
+  }
+  /* Remove absolute margins & borders on print paper */
+  #printable-area-inner {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 210mm; /* Sized to A4 */
+    min-height: auto;
+    margin: 0 !important;
+    padding: 20mm !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  /* Hide the overlay container backgrounds during print */
+  #print-overlay-preview, #paper-flow-viewport {
+    background: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+}

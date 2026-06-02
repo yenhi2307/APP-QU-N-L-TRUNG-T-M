@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý Giáo viên Tiếng Anh",
+  "description": "Ứng dụng độc lập giúp giáo viên tự do quản lý học sinh, danh sách lớp, điểm danh, tính học phí, theo dõi bảng điểm tiến độ, mẫu soạn giáo án, bài tập và tự động hóa soạn tin nhắn thông báo phụ huynh chuyên nghiệp.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
